@@ -48,6 +48,11 @@ Route::get('/schedule', function () {
     return "<pre>$output</pre>";
 });
 
+//web view link
+Route::get('/contactUs', function () {
+    return view('Contact.contact');
+});
+
 Route::get('howorder-show', [OrderController::class, 'OrderPageShow'])->name('howOrder.show');
 Route::get('get-privacy-policy', [PolicyController::class, 'getPrivacyPolicy'])->name('get-privacy-policy');
 Route::get('get-term-conditions', [TermConditionController::class, 'getTermCondition'])->name('get-term-conditions');
